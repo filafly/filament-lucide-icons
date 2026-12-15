@@ -4,7 +4,7 @@
 
 # Filament Lucide Icons
 
-A [Lucide](https://lucide.dev) icon set for [Filament Icons](https://github.com/filafly/filament-icons). Register one plugin and every icon in Filament's own UI (sidebar, tables, forms, actions, notifications, the rich editor toolbar, multi-factor auth and the rest) switches to Lucide. All 2,287 Lucide icons are also available as an enum for your own resources.
+A [Lucide](https://lucide.dev) icon set for [Filament Icons](https://github.com/filafly/filament-icons). Register one plugin and every icon in Filament's own UI (sidebar, tables, forms, actions, notifications, the rich editor toolbar, multi-factor auth and the rest) switches to Lucide. All 2,498 Lucide icons are also available as an enum for your own resources.
 
 Works with Filament 4 and 5.
 
